@@ -1,0 +1,7 @@
+project_id = "nferzrfsitltxzkdzaua"
+
+[functions.fetch-aqi]
+verify_jwt = false
+
+[functions.health-chat]
+verify_jwt = false

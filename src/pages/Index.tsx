@@ -1,0 +1,19 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import HealthAnalyzer from "@/components/HealthAnalyzer";
+import Features from "@/components/Features";
+import Footer from "@/components/Footer";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <Hero />
+      <HealthAnalyzer />
+      <Features />
+      <Footer />
+    </div>
+  );
+};
+
+export default Index;
